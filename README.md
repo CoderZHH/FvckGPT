@@ -1,6 +1,16 @@
 # 夜班货场
 
-用手机控制准星、走位和开火，在电脑上玩第一人称废土竞技。支持单人挑战和 1v1 至 5v5 局域网联机。每位玩家使用一台电脑和一部手机。
+<img src="./assets/readme/cover.webp" width="100%" alt="夜班货场。橙蓝回收员在废土货场争夺发光电池。">
+
+**转动手机瞄准，在电脑上看第一人称对局。** 可以独自挑战巡逻机，也可以在 **1v1 至 5v5 局域网对战**里把电池抢回己方货台。每位玩家使用一台电脑和一部手机。
+
+[快速开玩](#启动) · [查看对局规则](#用手机开玩) · [可编辑美术素材](art/README.md)
+
+## 对局画面
+
+[![《夜班货场》的真实第一人称游戏画面，重脉冲器瞄向中央货场。](assets/readme/match.jpg)](art/previews/relay-combat-animation.mp4)
+
+[看断电争夺实录](art/previews/relay-combat-animation.mp4) · [看三种武器的换弹演出](art/previews/equipment-animation.mp4)
 
 ## 启动
 

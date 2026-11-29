@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">夜班货场</title>
+  <desc id="desc">手机瞄准，大屏交火。废土货场里，橙蓝两队争夺一枚发光电池。</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="1200" height="440" rx="14"/>
+    </clipPath>
+    <pattern id="hazard" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <rect width="8" height="18" fill="#dc8b48"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="440" fill="#141f1c"/>
+    <!-- Keep the battery, both teams and the gantry legible in the crop. -->
+    <image href="../../../art/illustrations/wasteland-key-art.jpg" x="452" y="-34" width="748" height="499" preserveAspectRatio="xMidYMid meet"/>
+    <path d="M0 0H645L502 440H0Z" fill="#141f1c"/>
+    <path d="M645 0H652L509 440H502Z" fill="#dc8b48"/>
+    <path d="M0 354H530L502 440H0Z" fill="#101815"/>
+    <path d="M0 354H530" stroke="#526358" stroke-width="2"/>
+    <path d="M72 86H505" stroke="#6c7869" stroke-width="2"/>
+    <rect x="72" y="63" width="60" height="10" fill="url(#hazard)"/>
+    <path d="M459 330h77l-22 67h-77z" fill="url(#hazard)" opacity=".68"/>
+    <g font-family="'Arial Narrow', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+      <text x="72" y="132" fill="#d1dd91" font-size="26" font-weight="700" letter-spacing="4">NIGHT SHIFT YARD</text>
+      <text x="65" y="244" fill="#fbebc7" font-size="101" font-weight="900" letter-spacing="1">夜班货场</text>
+      <text x="73" y="305" fill="#ecceb0" font-size="34" font-weight="650" letter-spacing="1">手机瞄准 · 大屏交火</text>
+      <text x="73" y="404" fill="#f4e5c6" font-size="26" font-weight="650">单人挑战 / 1v1–5v5 局域网联机</text>
+    </g>
+  </g>
+</svg>
