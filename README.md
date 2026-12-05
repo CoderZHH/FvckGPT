@@ -53,6 +53,6 @@ npm run preview:https
 
 ## 项目资料
 
-- [开发、测试与 HTTPS 部署](docs/development.md)
+- [开发者接手指南](docs/development.md) · 启动方式、联机数据流、部署、容量基线和实机验收
 - [美术包、模型与实战录像](art/README.md)
 - [iOS 扫码手柄与原生触感](ios/README.md)

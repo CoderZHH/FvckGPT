@@ -4,7 +4,13 @@
   "private": true,
   "type": "module",
   "engines": { "node": ">=22" },
-  "scripts": { "start": "node game/server.js", "preview:https": "node game/https-preview.js", "test": "node --test" },
+  "scripts": {
+    "start": "node game/server.js",
+    "start:hosted": "node game/server.js --hosted-preview",
+    "preview:https": "node game/https-preview.js",
+    "test": "node --test",
+    "benchmark:signaling": "node scripts/benchmark-signaling.js"
+  },
   "dependencies": {
     "qrcode": "1.5.4",
     "three": "0.184.0",
