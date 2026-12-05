@@ -323,11 +323,14 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const port = Number(NIGHTSHIFT_PORT ?? defaultPort);
   const codespaceOrigin = CODESPACES === 'true' && CODESPACE_NAME && GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN
     ? `https://${CODESPACE_NAME}-${port}.${GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN}` : undefined;
-  const origin = NIGHTSHIFT_ORIGIN ?? codespaceOrigin;
+  const origin = parseOrigin(NIGHTSHIFT_ORIGIN ?? codespaceOrigin);
+  const practiceOnly = process.argv.includes('--hosted-preview');
+  if (practiceOnly && !origin?.startsWith('https://')) {
+    throw new Error('Hosted preview requires NIGHTSHIFT_ORIGIN to be its public HTTPS address.');
+  }
   const tls = NIGHTSHIFT_TLS_CERT && NIGHTSHIFT_TLS_KEY ? { cert: readFileSync(NIGHTSHIFT_TLS_CERT),
     key: readFileSync(NIGHTSHIFT_TLS_KEY) } : undefined;
-  const yard = await startYardServer({ port, host: NIGHTSHIFT_HOST, ip: NIGHTSHIFT_IP, origin, tls });
-  const publicOrigin = parseOrigin(origin);
-  const room = publicOrigin ?? `${yard.scheme}://${yard.ip}:${yard.port}`;
+  const yard = await startYardServer({ port, host: NIGHTSHIFT_HOST, ip: NIGHTSHIFT_IP, origin, tls, practiceOnly });
+  const room = origin ?? `${yard.scheme}://${yard.ip}:${yard.port}`;
   console.log(`夜班货场 · 行动大厅\n每台电脑打开 ${room}/，各自用手机扫码选择行动。`);
 }
